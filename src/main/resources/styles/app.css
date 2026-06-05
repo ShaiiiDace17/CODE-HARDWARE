@@ -1,0 +1,114 @@
+/* ============================================
+   HARDWARE POS SYSTEM - PROFESSIONAL STYLING
+   Unified theme and component styles
+   ============================================ */
+
+/* Color palette
+   Primary Background: #0B132B
+   Secondary Panels:  #1C2541
+   Accent Blue:       #3A86FF
+   Accent Green:      #00E676
+   Accent Yellow:     #FFD60A
+   Accent Red/Pink:   #FF4D6D
+   Primary Text:      #FFFFFF
+   Secondary Text:    #B8C1EC
+   Border Color:      #2D4EA2
+*/
+
+.root {
+    -fx-font-family: 'Segoe UI', 'Inter', sans-serif;
+    -fx-background-color: #0B132B;
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Buttons */
+.button {
+    -fx-font-weight: 600;
+    -fx-text-fill: #FFFFFF;
+    -fx-cursor: hand;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-background-color: linear-gradient(#3A86FF, #2F6FE6);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.28), 10, 0, 0, 4);
+    -fx-padding: 10px 18px;
+    -fx-font-size: 13px;
+    -fx-border-color: #2D4EA2;
+    -fx-border-width: 1;
+}
+.button:hover { -fx-background-color: linear-gradient(#4EA2FF, #3A86FF); }
+.button:pressed { -fx-scale-x: 0.98; -fx-scale-y: 0.98; }
+
+.button.buy-btn   { -fx-background-color: linear-gradient(#00E676, #00C858); -fx-text-fill: #0B132B; }
+.button.checkout-btn { -fx-background-color: linear-gradient(#FFD60A, #FFCF3A); -fx-text-fill: #0B132B; }
+.button.delete-btn { -fx-background-color: linear-gradient(#FF4D6D, #FF2E55); }
+.button.transparent-btn { -fx-background-color: transparent; -fx-text-fill: #3A86FF; -fx-border-color: #3A86FF; -fx-border-width: 1.2; }
+
+/* Cards / Panels */
+.dashboard-card, .product-box {
+    -fx-background-color: #1C2541;
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: #2D4EA2;
+    -fx-border-width: 1;
+    -fx-padding: 16px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.28), 12, 0, 0, 6);
+}
+
+.dashboard-title-blue { -fx-text-fill: #3A86FF; -fx-font-weight: 700; }
+
+.dashboard-panel { -fx-background-color: transparent; -fx-text-fill: #B8C1EC; }
+
+/* Tables */
+.table-view {
+    -fx-background-color: #1C2541;
+    -fx-control-inner-background: #1C2541;
+    -fx-table-cell-border-color: #2D4EA2;
+    -fx-table-header-border-color: #2D4EA2;
+    -fx-text-background-color: #FFFFFF;
+    -fx-font-size: 13px;
+}
+.table-view .column-header-background { -fx-background-color: #0B132B; -fx-border-color: #2D4EA2; }
+.table-view .column-header .label { -fx-font-weight: 700; -fx-text-fill: #FFFFFF; -fx-font-size: 13px; }
+.table-view .table-row-cell { -fx-background-color: #1C2541; -fx-text-fill: #FFFFFF; }
+.table-view .table-row-cell:hover { -fx-background-color: #273248; }
+.table-view .table-row-cell:filled:selected, .table-view .table-row-cell:focused:selected { -fx-background-color: #2D4EA2; -fx-text-fill: #0B132B; }
+
+/* Labels */
+.label { -fx-text-fill: #FFFFFF; -fx-font-weight: 500; }
+.label.title { -fx-font-size: 18px; -fx-font-weight: 700; -fx-text-fill: #3A86FF; }
+.label.subtitle { -fx-font-size: 14px; -fx-text-fill: #B8C1EC; }
+
+/* Inputs */
+.text-field, .password-field, .combo-box, .combo-box-base, .text-area {
+    -fx-background-color: #0B132B;
+    -fx-control-inner-background: #0B132B;
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: #2D4EA2;
+    -fx-border-width: 1.2;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 10 12;
+}
+.text-field:focused, .password-field:focused, .combo-box:focused, .combo-box-base:focused, .text-area:focused {
+    -fx-border-color: #3A86FF; -fx-effect: dropshadow(gaussian, rgba(58,134,255,0.14), 8, 0, 0, 2);
+}
+
+/* Lists, tabs, separators, scrollbars */
+.list-view, .list-cell { -fx-background-color: #1C2541; -fx-text-fill: #FFFFFF; }
+.tab-pane .tab { -fx-font-weight: 700; -fx-text-fill: #B8C1EC; }
+.tab-pane .tab:selected { -fx-text-fill: #3A86FF; -fx-border-color: transparent; }
+.separator { -fx-border-color: #2D4EA2; }
+.scroll-bar .thumb { -fx-background-color: #273248; -fx-background-radius: 6; }
+
+/* Receipt styling (shared) */
+.receipt-box {
+    -fx-background-color: #0B132B;
+    -fx-border-color: #2D4EA2;
+    -fx-border-width: 2;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-padding: 20px;
+}
+.receipt-text { -fx-font-family: 'Consolas', monospace; -fx-font-size: 13px; -fx-text-fill: #FFFFFF; -fx-line-spacing: 4; }
+

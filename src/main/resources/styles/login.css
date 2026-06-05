@@ -1,0 +1,35 @@
+/* Login Page Styles - unified theme */
+
+.root {
+    -fx-background-color: #0B132B;
+    -fx-alignment: center;
+}
+
+.label { -fx-font-size: 16px; -fx-text-fill: #FFFFFF; -fx-font-family: 'Segoe UI'; }
+
+.text-field, .password-field {
+    -fx-background-color: #0B132B;
+    -fx-border-color: #2D4EA2;
+    -fx-border-width: 1.2;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-padding: 8 12;
+}
+
+.text-field:focused, .password-field:focused { -fx-border-color: #3A86FF; -fx-effect: dropshadow(gaussian, rgba(58,134,255,0.14), 8, 0, 0, 3); }
+
+.button {
+    -fx-padding: 10 20;
+    -fx-font-size: 16;
+    -fx-font-weight: 700;
+    -fx-background-color: linear-gradient(#3A86FF, #2F6FE6);
+    -fx-text-fill: white;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.28), 10, 0, 0, 4);
+}
+
+.button:hover { -fx-background-color: linear-gradient(#4EA2FF, #3A86FF); }
